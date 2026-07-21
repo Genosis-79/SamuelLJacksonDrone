@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<xml>
+    <Name value="SamuelLJacksonDrone" />
+    <DisplayName value="Samuel L Jackson Drone" />
+    <Description value="Turn the drone into Samuel L Jackson" />
+    <Author value="Genosis" />
+    <Version value="3.0" />
+	<Website value="https://youtube.com/Genosis" />
+</xml>
